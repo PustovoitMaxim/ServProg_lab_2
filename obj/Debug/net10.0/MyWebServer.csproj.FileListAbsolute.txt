@@ -1,0 +1,14 @@
+D:\ServProg\Lab2\bin\Debug\net10.0\MyWebServer.exe
+D:\ServProg\Lab2\bin\Debug\net10.0\MyWebServer.deps.json
+D:\ServProg\Lab2\bin\Debug\net10.0\MyWebServer.runtimeconfig.json
+D:\ServProg\Lab2\bin\Debug\net10.0\MyWebServer.dll
+D:\ServProg\Lab2\bin\Debug\net10.0\MyWebServer.pdb
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.AssemblyInfoInputs.cache
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.AssemblyInfo.cs
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.csproj.CoreCompileInputs.cache
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.dll
+D:\ServProg\Lab2\obj\Debug\net10.0\refint\MyWebServer.dll
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.pdb
+D:\ServProg\Lab2\obj\Debug\net10.0\MyWebServer.genruntimeconfig.cache
+D:\ServProg\Lab2\obj\Debug\net10.0\ref\MyWebServer.dll
